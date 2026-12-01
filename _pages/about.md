@@ -4,9 +4,7 @@ title: "Andrea Visintini"
 author_profile: true
 
 ---
-# Andrea Visintini
-
-I am Andrea Visintini, a PhD Candidate in philosophy of science at Scuola Normale Superiore di Pisa. My PhD is part of the HuME PhD, joint with IUSS Pavia and University of Milan.
+I am a PhD candidate in philosophy at Scuola Normale Superiore di Pisa. My PhD is part of the HuME PhD, joint with IUSS Pavia and University of Milan.
 
 My PhD Supervisor is Mario Piazza. My PhD Co-Supervisor is Achille Varzi.
 
