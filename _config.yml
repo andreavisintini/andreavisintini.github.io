@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "air" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Andrea Visintini – Philosophy of Science, Scuola Normale Superiore"
+title                    : "Andrea Visintini – Philosophy, Scuola Normale Superiore"
 title_separator          : "-"
 name                     : &name "Andrea Visintini"
-description              : &description "Andrea Visintini, PhD candidate in philosophy of science at Scuola Normale Superiore (Pisa). Publications, talks, CV."   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Andrea Visintini, PhD candidate in philosophy at Scuola Normale Superiore (Pisa). Publications, talks, CV."   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://andreavisintini.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
