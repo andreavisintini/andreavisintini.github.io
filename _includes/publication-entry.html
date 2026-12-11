@@ -11,6 +11,7 @@
       {% if include.post.authors %}{{ include.post.authors | escape }}{% endif %}
       {% if include.post.venue %}{% if include.post.authors %}. {% endif %}<em>{{ include.post.venue | escape }}</em>{% endif %}
       {% if include.post.year %}{% if include.post.authors or include.post.venue %}, {% endif %}{{ include.post.year }}{% endif %}
+      {% if include.post.doi %} · <a href="https://doi.org/{{ include.post.doi | escape }}">DOI</a>{% endif %}
     </p>
   {% endif %}
 </article>
