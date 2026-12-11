@@ -1,6 +1,7 @@
 ---
 title: "The Five-dimensional Ego"
 collection: publications
-status: under_review
+status: published
 authors: "Andrea Visintini"
+venue: "Forthcoming in Philosophical Studies"
 ---
